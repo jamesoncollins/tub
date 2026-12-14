@@ -1,0 +1,17 @@
+# Design decisions
+
+Record each hardware or interface choice here with its status, rationale, and any checks that could change it. Keep the system requirements in [System architecture](architecture.md) and component specifications and test results in the relevant component notes.
+
+## BLE node board and sensor interface
+
+**Status** · Working choice
+
+Use the SparkFun Thing Plus ESP32-C6 (DEV-22924) as the base board for the BLE sensor node. It provides BLE, LiPo charging, a battery fuel gauge, USB-C, and Qwiic. The DFRobot FireBeetle 2 ESP32-C6 and a fully custom ESP32-C6 board were discussed earlier. [SparkFun board documentation](https://docs.sparkfun.com/SparkFun_Thing_Plus_ESP32_C6/introduction/), [DFRobot board documentation](https://www.dfrobot.com/product-2771.html)
+
+The current add-on concept is a custom FeatherWing-style PCB with switchable 5 V meter power, a protected pulse input, and an ADS1015 over I²C for clip-on thermistor inputs. Before routing, confirm the header mapping against the exact board revision and verify the meter's electrical interface. [SparkFun schematic](https://docs.sparkfun.com/SparkFun_Thing_Plus_ESP32_C6/assets/board_files/Thing_Plus_ESP32_C6.pdf), [Flow sensor candidates](flow-sensors.md)
+
+## Flow meter
+
+**Status** · Leading candidate pending verification
+
+Evaluate the YF-G1 for both inlet and outlet flow measurements. Confirm the exact supplier part, plumbing fit, operating conditions, and pulse behavior before selecting it for the build. [Flow sensor candidates](flow-sensors.md)

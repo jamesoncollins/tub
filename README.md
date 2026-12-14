@@ -2,6 +2,14 @@
 
 This repository is the home for the Tub Monitor hardware set and the software that runs it. The project is in setup. Device designs and system-wide software will be listed here as they are added.
 
+## Current design
+
+The system will use a Bluetooth Low Energy (BLE) sensor node that can read at least one temperature sensor and at least one flow sensor. A separate main controller will receive the readings and drive the display.
+
+- [System architecture](docs/architecture.md)
+- [Design decisions](docs/design-decisions.md)
+- [Flow sensor candidates](docs/flow-sensors.md)
+
 ## Repository layout
 
 | Path | Contents |
