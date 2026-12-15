@@ -59,3 +59,13 @@ Select every populated FeatherWing component from the JLCPCB assembly library, i
 
 - Quote standard two-layer, 1.6 mm FR-4 with 1 oz outer copper, green solder mask, lead-free HASL, and tented through-vias. Use 0.20 mm minimum track width and copper clearance, 0.50 mm copper-to-edge clearance, and 0.60 mm via pads with 0.30 mm mechanical drills. [JLCPCB low-cost rules](https://jlcpcb.com/blog/custom-pcb-cost), [Board capabilities](https://jlcpcb.com/capabilities/pcb-capabilities)
 - For a single-sided Economic PCBA quote, select the top-side parts and hand-solder the two downward-facing host headers J6 and J7. Compare the quote for the top-side through-hole parts as well. JLCPCB can add process tooling during order preparation. Review the assembly preview and confirm connector pin 1 and fitting orientation. [JLCPCB assembly capabilities](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)
+
+### Placement rotation corrections
+
+In JLCPCB Tools, add these exact LCSC part-number corrections before exporting the placement CSV. Leave X and Y offsets at zero. Check pin 1 in the JLCPCB placement preview. If the CSV already contains these rotations, use those angles as imported.
+
+| References | LCSC part | Rotation correction | Expected CSV rotation |
+| --- | --- | ---: | ---: |
+| J2–J5 | `C158012` | +180° | 180° |
+| J8 | `C7501581` | +90° | 90° |
+| J9 | `C7501580` | +90° | 90° |
