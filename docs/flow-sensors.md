@@ -9,5 +9,5 @@ The planned measurement points are the inlet and outlet. The BLE node must be ab
 ## What to verify
 
 - Record the supplier, exact part, and datasheet for the unit under test. Check thread and fitting compatibility, water temperature and pressure ratings, and the expected flow range at each measurement point.
-- Measure current draw and pulse output at 5 V. Use the measured output voltage and output type to define the node's input circuit.
+- Measure current draw and scope the delivered meter's pulse line with a 5 V supply and R14 omitted. If the signal has no reliable high level, repeat with a pull-up to the switched meter supply and confirm the sensor can sink the chosen pull-up current. Seeed's G1 example uses a 10 kΩ pull-up and lists a high above 4.5 V at a 5 V supply. A high-level voltage alone does not distinguish a driven output from a pulled-up output. [Seeed G1 wiring example and output table](https://wiki.seeedstudio.com/G1_Water_Flow_Sensor/)
 - Check how long the output takes to settle after power-on. Measure pulses per liter against a known volume and verify whether the proposed sampling window captures low flow reliably.

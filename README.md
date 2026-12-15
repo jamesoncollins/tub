@@ -10,6 +10,11 @@ The system will use a Bluetooth Low Energy (BLE) sensor node that can read at le
 - [Design decisions](docs/design-decisions.md)
 - [Flow sensor candidates](docs/flow-sensors.md)
 
+| Device | Parts list |
+| --- | --- |
+| [BLE sensor node and FeatherWing](devices/ble-sensor-node/README.md) | [BLE sensor node BOM](devices/ble-sensor-node/BOM.md) |
+| [Main controller and display](devices/main-controller/README.md) | [Main controller BOM](devices/main-controller/BOM.md) |
+
 ## Repository layout
 
 | Path | Contents |

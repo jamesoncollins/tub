@@ -14,6 +14,7 @@ flowchart LR
 
 - Each node must support at least one temperature sensor and at least one flow sensor. The system concept includes flow measurement at the inlet and outlet. The number of nodes and how the sensors are assigned to them are open.
 - The working hardware design uses a rechargeable battery, a SparkFun Thing Plus ESP32-C6, and a FeatherWing-style sensor interface board. The add-on board would provide a switchable 5 V supply for the flow meter, a protected pulse input, and inputs for clip-on pipe temperature probes. [Board decision](design-decisions.md#ble-node-board-and-sensor-interface)
+- The [FeatherWing requirements](../devices/ble-sensor-node/pcb/esp32-c6-featherwing/requirements.md) specify the board interfaces and bring-up checks.
 - The planned operating pattern is to wake periodically, power and read the flow meter, read the temperature sensor, publish the readings over BLE, and return to sleep. About five seconds between readings is the initial target. The meter settling time and pulse-counting window will be determined by testing. [Flow sensor candidates](flow-sensors.md)
 
 ## Main controller and display

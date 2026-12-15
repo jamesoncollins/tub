@@ -10,6 +10,12 @@ Use the SparkFun Thing Plus ESP32-C6 (DEV-22924) as the base board for the BLE s
 
 The current add-on concept is a custom FeatherWing-style PCB with switchable 5 V meter power, a protected pulse input, and an ADS1015 over I²C for clip-on thermistor inputs. Before routing, confirm the header mapping against the exact board revision and verify the meter's electrical interface. [SparkFun schematic](https://docs.sparkfun.com/SparkFun_Thing_Plus_ESP32_C6/assets/board_files/Thing_Plus_ESP32_C6.pdf), [Flow sensor candidates](flow-sensors.md)
 
+## Switched 5 V converter
+
+**Status** · Selected for the draft schematic
+
+Use the TI TPS63802DLAR buck-boost converter, JLCPCB part `C2845237`, to generate 5 V from the diode-ORed Thing Plus `V_USB` and `V_BATT` rails. It supports a 1.3–5.5 V operating input range, requires more than 1.8 V at startup, and disconnects the load in shutdown. Use a GPIO-controlled enable with a default-off bias. Verify the converter input range after the diodes, including USB hot-plug and low battery, and bench-check 5 V startup and shutdown with the selected meter. [TI datasheet](https://www.ti.com/lit/ds/symlink/tps63802.pdf), [JLCPCB listing](https://jlcpcb.com/partdetail/TPS63802DLAR/C2845237)
+
 ## Flow meter
 
 **Status** · Leading candidate pending verification
