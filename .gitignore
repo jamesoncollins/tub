@@ -20,6 +20,7 @@ node_modules/
 **/jlcpcb/gerber/
 **/jlcpcb/production_files/
 **/jlcpcb/project.db*
+!devices/ble-sensor-node/pcb/esp32-c6-featherwing/jlcpcb/project.db
 **/jlcpcb/schematics-before-plugin-attributes.zip
 
 # Local environment and OS files

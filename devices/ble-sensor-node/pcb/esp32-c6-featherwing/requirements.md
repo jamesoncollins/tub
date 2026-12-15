@@ -62,7 +62,7 @@ Select every populated FeatherWing component from the JLCPCB assembly library, i
 
 ### Placement rotation corrections
 
-In JLCPCB Tools, add these exact LCSC part-number corrections before exporting the placement CSV. Leave X and Y offsets at zero. Check pin 1 in the JLCPCB placement preview. If the CSV already contains these rotations, use those angles as imported.
+JLCPCB Tools loads these exact LCSC part-number corrections from the tracked [project database](jlcpcb/project.db). Both positional offsets are zero. The project-local correction set contains only these three rules, so review other component orientations in the JLCPCB placement preview after regenerating the CSV. Check pin 1 and use the connector angles as imported when they match the table.
 
 | References | LCSC part | Rotation correction | Expected CSV rotation |
 | --- | --- | ---: | ---: |
