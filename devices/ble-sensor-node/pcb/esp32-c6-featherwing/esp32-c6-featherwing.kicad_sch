@@ -6983,7 +6983,7 @@
 				)
 			)
 		)
-		(property "Value" "Analog input 2"
+		(property "Value" "JST XH 2-pin header"
 			(at 179.705 133.477 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7108,7 +7108,7 @@
 				)
 			)
 		)
-		(property "Value" "Analog input 0"
+		(property "Value" "JST XH 2-pin header"
 			(at 41.275 133.477 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7591,7 +7591,7 @@
 				)
 			)
 		)
-		(property "Value" "Analog input 1"
+		(property "Value" "JST XH 2-pin header"
 			(at 111.125 133.477 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8037,7 +8037,7 @@
 				)
 			)
 		)
-		(property "Value" "Analog input 3"
+		(property "Value" "JST XH 2-pin header"
 			(at 248.285 133.477 0)
 			(show_name no)
 			(do_not_autoplace no)

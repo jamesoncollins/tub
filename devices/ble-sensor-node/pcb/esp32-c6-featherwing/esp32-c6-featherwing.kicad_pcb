@@ -1703,7 +1703,7 @@
 				)
 			)
 		)
-		(property "Value" "Analog input 2"
+		(property "Value" "JST XH 2-pin header"
 			(at 1.25 4.6 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2533,7 +2533,7 @@
 				)
 			)
 		)
-		(property "Value" "Analog input 1"
+		(property "Value" "JST XH 2-pin header"
 			(at 1.25 4.6 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3253,7 +3253,7 @@
 				)
 			)
 		)
-		(property "Value" "Analog input 3"
+		(property "Value" "JST XH 2-pin header"
 			(at 1.25 4.6 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6361,7 +6361,7 @@
 				)
 			)
 		)
-		(property "Value" "Analog input 0"
+		(property "Value" "JST XH 2-pin header"
 			(at 1.25 4.6 0)
 			(layer "F.Fab")
 			(hide yes)
