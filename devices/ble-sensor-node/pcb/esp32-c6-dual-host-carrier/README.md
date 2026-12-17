@@ -4,7 +4,9 @@ Open the [project](esp32-c6-dual-host-carrier.kicad_pro) in KiCad 10. This route
 
 ## Header map
 
-See the [host alignment graphic](host-alignment.svg) for an overlay of the header rows and mounting holes.
+See the [host alignment graphic](host-alignment.svg) for an overlay of the header rows and mounting holes, and the [host board reference drawings](../../README.md#host-board-reference-drawings) for the manufacturers' pinouts and dimensions.
+
+The schematic includes both header pinouts as embedded reference images on the right of the sheet. In the PCB editor, the matching dimension drawings are embedded to the right of the board on `User.Drawings` (`Dwgs.User`). They are outside the fabrication outline.
 
 J7 is shared. J6 belongs to the Thing Plus, and J10 belongs to the FireBeetle. J6 and J7 retain the original Wing numbering, with pin 1 at the antenna end. J10 follows DFRobot P1 numbering, with pin 1 at the USB end. The provisional layout uses 2.54 mm pitch, 20.32 mm from J7 to J6, and 22.86 mm from J7 to J10. Confirm the FireBeetle row spacing and longitudinal offset on the intended board revision. [SparkFun CAD](https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_C6/tree/main/Hardware) · [DFRobot pinout and mechanical files](https://wiki.dfrobot.com/dfr1075/)
 
