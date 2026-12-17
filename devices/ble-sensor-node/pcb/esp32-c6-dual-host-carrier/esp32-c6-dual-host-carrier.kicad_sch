@@ -4419,7 +4419,7 @@
 		)
 		(uuid "33031401-df84-4a48-b702-2e3dc4db15d4")
 	)
-	(text "J6/J7 count from the antenna end. J10 counts from the USB end."
+	(text "J6/J7 count from antenna end. J7.1-16 = SparkFun J1.13-28. J10 counts from USB end."
 		(exclude_from_sim no)
 		(at 23.09 186.54 0)
 		(effects
@@ -4430,7 +4430,7 @@
 		)
 		(uuid "4a61834c-a054-5bc9-9ac2-ca59d78c0075")
 	)
-	(text "Shared 16-pin header (Thing Plus numbering)"
+	(text "Shared 16-pin header (carrier J7 numbering)"
 		(exclude_from_sim no)
 		(at 100.56 183.94 0)
 		(effects
