@@ -10,6 +10,12 @@ Use the SparkFun Thing Plus ESP32-C6 (DEV-22924) as the base board for the BLE s
 
 The current add-on concept is a custom FeatherWing-style PCB with switchable 5 V meter power, a protected pulse input, and an ADS1015 over I²C for clip-on thermistor inputs. Before routing, confirm the header mapping against the exact board revision and verify the meter's electrical interface. [SparkFun schematic](https://docs.sparkfun.com/SparkFun_Thing_Plus_ESP32_C6/assets/board_files/Thing_Plus_ESP32_C6.pdf), [Flow sensor candidates](flow-sensors.md)
 
+## Dual-host sensor carrier
+
+**Status** · Routed prototype pending physical verification
+
+Use one shared header row and a dedicated row for each host. Three solder jumpers select the enable, pulse, and wake signals so both hosts can use full socket strips. The Thing Plus keeps its USB and battery inputs to the switched 5 V converter. The FireBeetle adds a diode-isolated 3.3 V input through its dedicated row, so the mounted host selects the power path. Both hosts use GPIO6/7 for the ADC and the carrier-mounted Qwiic port. The [carrier instructions](../devices/ble-sensor-node/pcb/esp32-c6-dual-host-carrier/README.md) record the jumper settings and bring-up checks.
+
 ## Switched 5 V converter
 
 **Status** · Selected for the draft schematic

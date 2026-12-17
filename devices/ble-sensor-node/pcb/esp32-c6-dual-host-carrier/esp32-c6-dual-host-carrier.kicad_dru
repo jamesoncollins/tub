@@ -1,0 +1,7 @@
+(version 1)
+
+# The carrier accepts one of the two dedicated host rows per assembly.
+# Keep copper and drill clearance checks active for both rows.
+(rule "Alternate host header courtyards"
+  (condition "(A.Reference == 'J6' && B.Reference == 'J10') || (A.Reference == 'J10' && B.Reference == 'J6')")
+  (constraint courtyard_clearance (min -1.10mm)))
