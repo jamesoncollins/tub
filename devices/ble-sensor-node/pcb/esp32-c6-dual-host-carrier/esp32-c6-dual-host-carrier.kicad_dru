@@ -5,3 +5,13 @@
 (rule "Alternate host header courtyards"
   (condition "(A.Reference == 'J6' && B.Reference == 'J10') || (A.Reference == 'J10' && B.Reference == 'J6')")
   (constraint courtyard_clearance (min -1.10mm)))
+
+# Only the mounting hardware for the fitted host is installed.
+(rule "Alternate host mounting hardware courtyards"
+  (condition "(A.Reference == 'H1' && B.Reference == 'H7') || (A.Reference == 'H7' && B.Reference == 'H1') || (A.Reference == 'H3' && B.Reference == 'H5') || (A.Reference == 'H5' && B.Reference == 'H3') || (A.Reference == 'H4' && B.Reference == 'H6') || (A.Reference == 'H6' && B.Reference == 'H4')")
+  (constraint courtyard_clearance (min -2mm)))
+
+# H7 uses a 3.5 mm diameter head. Its body clears J11 by at least 0.4 mm.
+(rule "Qwiic connector and narrow M2 head"
+  (condition "(A.Reference == 'H7' && B.Reference == 'J11') || (A.Reference == 'J11' && B.Reference == 'H7')")
+  (constraint courtyard_clearance (min -0.35mm)))

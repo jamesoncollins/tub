@@ -42,9 +42,15 @@ R17 and R18 provide 4.7 kΩ pull-ups on the GPIO6/7 I²C bus. The FireBeetle has
 | Host | Carrier holes | Centers (mm) | Drill |
 | --- | --- | --- | --- |
 | Thing Plus, USB end | H1, H2 | (102.54, 155.88), (120.32, 155.88) | 3.2 mm |
+| Thing Plus, antenna end | H5, H6 | (102.54, 102.54), (120.32, 102.54) | 3.2 mm |
 | FireBeetle 2, antenna end | H3, H4 | (99.16, 97.77), (121.16, 97.77) | 2.2 mm |
+| FireBeetle 2, USB end, left | H7 | (99.16, 154.37) | 2.2 mm |
 
-The Thing Plus pair matches SparkFun's 17.78 mm spacing with the headers aligned. The FireBeetle pair follows the 22.00 mm spacing in the DFR1075 V1.1 mechanical drawing; confirm the registration on the physical stack. J11 faces outward from a 2.66 mm side tab to clear the Thing Plus mounting hardware and leave the USB end available. [SparkFun board CAD](https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_C6/blob/main/Hardware/Thing_Plus_ESP32_C6.brd) · [DFRobot mechanical drawing](https://dfimg.dfrobot.com/wiki/20576/DFR1075_firebeetle-esp32-c6-microcontroller_dimension_v1.pdf)
+All four Thing Plus drill positions align with the 17.78 × 53.34 mm mounting pattern. The ESP32-C6 module obstructs the antenna-end mounting holes on the SparkFun host, so H5 and H6 are available for carrier mounting where the assembled stack permits. [SparkFun board dimensions](https://docs.sparkfun.com/SparkFun_Thing_Plus_ESP32_C6/hardware_overview/#board-dimensions) · [SparkFun board CAD](https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_C6/blob/main/Hardware/Thing_Plus_ESP32_C6.brd)
+
+The three FireBeetle holes follow the 22.00 × 56.60 mm mounting pattern in the DFR1075 V1.1 drawing. H7 requires a narrow M2 head or spacer with outer diameter no greater than 3.5 mm to clear J11. The fourth FireBeetle drill would intersect H2. Install hardware for the selected host only. [DFRobot mechanical drawing](https://dfimg.dfrobot.com/wiki/20576/DFR1075_firebeetle-esp32-c6-microcontroller_dimension_v1.pdf)
+
+The rectangular carrier is 29.06 × 62.35 mm with four 2.54 mm corner radii. J11 faces outward from the straight side edge. H5 and H6 are unplated drills in the antenna copper keepout, with specific DRC exclusions for those drills. The courtyard rules permit overlap between alternative mounting hardware and the narrow H7 head beside J11. Verify the physical stack and hardware before fabrication.
 
 ## Before fabrication
 
