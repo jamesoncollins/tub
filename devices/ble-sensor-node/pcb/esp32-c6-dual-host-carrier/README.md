@@ -33,6 +33,24 @@ Fit J7 and the row for the selected host. Hand-solder J6 for the Thing Plus or J
 | Wake button | J7.11 (GPIO1) | J7.4 (P2 position 13, GPIO1) |
 | Converter source | J6.10 USB and J6.12 battery | J10.2 regulated 3.3 V through D5 |
 
+### Pin-selection rationale
+
+GPIO0–GPIO7 on the ESP32-C6 support the low-power GPIO domain. This allows wakeup, sensing, and selected output control while the main CPU is asleep. GPIO1, GPIO2 and GPIO3 are available low-power pins on both hosts, and the carrier uses the same firmware GPIO numbers for either host. The selected GPIOs also avoid the ESP32-C6 boot-strapping pins. GPIO1 and GPIO2 could be interchanged in a different board design because both support low-power GPIO input. [ESP32-C6 GPIO documentation](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/api-reference/peripherals/gpio.html)
+
+| Signal | ESP32-C6 GPIO | Reason for assignment |
+| --- | --- | --- |
+| Wake button | GPIO1 (A1 on Thing Plus) | Supports active-low EXT1 deep-sleep wakeup. R15 provides the external 3.3 V pull-up, and the momentary switch grounds the input. Other GPIOs from 0–7 can also be used for EXT1. |
+| Flow pulse | GPIO2 (A2 on Thing Plus) | Can route the conditioned pulse signal to the normal PCNT hardware peripheral while the main system is active. The LP GPIO interrupt capability also allows an LP-core program to count pulses while the main CPU is in deep sleep. GPIO2 is a suitable configurable input for these functions. |
+| Switched 5 V enable | GPIO3 (A3 on Thing Plus) | Supports low-power output control, allowing the LP core to enable the external sensor supply when needed. R5 keeps the converter enable low during reset or when the selection jumper is open. |
+| I²C SDA | GPIO6 | Fixed LP I²C data pin and the Thing Plus onboard Qwiic and fuel-gauge data signal. The ADS1015 and external Qwiic peripherals share this bus. |
+| I²C SCL | GPIO7 | Fixed LP I²C clock pin and the Thing Plus onboard Qwiic and fuel-gauge clock signal. |
+
+Use active-low EXT1 wakeup on GPIO1, debounce the momentary switch, and wait for its release before returning to sleep. The 3.3 V rail must remain powered for the button to wake the host. [ESP-IDF external wakeup](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/api-reference/system/sleep_modes.html#external-wakeup-ext1)
+
+During active operation, PCNT can count flow pulses without continuous CPU polling. For deep-sleep operation, implement pulse counting using LP-core GPIO interrupts and retain the accumulated count in LP memory. Configure the LP core and GPIO3 output state so the flow sensor remains powered during every intended counting interval. Validate the pulse count and total power consumption during deep sleep at the actual sensor pulse rate. [ESP-IDF PCNT](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c6/api-reference/peripherals/pcnt.html) · [ESP-IDF LP-core pulse-counting example](https://github.com/espressif/esp-idf/tree/v6.0/examples/system/ulp/lp_core/gpio_intr_pulse_counter) · [SparkFun hardware overview](https://docs.sparkfun.com/SparkFun_Thing_Plus_ESP32_C6/hardware_overview/#pinout-qwiic-connector)
+
+The Thing Plus SPI and UART pins remain unused by the carrier. Some of those pins already serve the host's microSD socket, fuel gauge or LEDs. The FireBeetle's default Arduino I²C pins are GPIO19/20, so explicitly configure GPIO6/7 for this carrier.
+
 ### Complete host header pin map
 
 The tables below use the **carrier's KiCad reference and pad number** as the physical PCB pin. Host pin numbers refer to SparkFun's J1 and DFRobot's P1/P2 in their published CAD. GPIO numbers are the ESP32-C6 firmware pin numbers. The host U1 pad is the physical pad of the ESP32-C6-WROOM-1 module on the Thing Plus or the ESP32-C6FH4 chip on the FireBeetle. The power and ground contacts connect to board rails, so they have no single GPIO.
