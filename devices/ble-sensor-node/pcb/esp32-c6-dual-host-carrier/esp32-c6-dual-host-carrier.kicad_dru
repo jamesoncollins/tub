@@ -11,7 +11,12 @@
   (condition "(A.Reference == 'H1' && B.Reference == 'H7') || (A.Reference == 'H7' && B.Reference == 'H1') || (A.Reference == 'H3' && B.Reference == 'H5') || (A.Reference == 'H5' && B.Reference == 'H3') || (A.Reference == 'H4' && B.Reference == 'H6') || (A.Reference == 'H6' && B.Reference == 'H4')")
   (constraint courtyard_clearance (min -2mm)))
 
-# H7 uses a 3.5 mm diameter head. Its body clears J11 by at least 0.4 mm.
-(rule "Qwiic connector and narrow M2 head"
-  (condition "(A.Reference == 'H7' && B.Reference == 'J11') || (A.Reference == 'J11' && B.Reference == 'H7')")
-  (constraint courtyard_clearance (min -0.35mm)))
+# J8 and R17 have non-overlapping bodies; the assembly courtyard margins overlap by ~0.2 mm.
+(rule "J8 calibration shunt beside I2C pullup"
+  (condition "(A.Reference == 'J8' && B.Reference == 'R17') || (A.Reference == 'R17' && B.Reference == 'J8')")
+  (constraint courtyard_clearance (min -0.25mm)))
+
+# Nonplated mounting holes introduce no copper. Keep all electrical pads outside the antenna keepout.
+(rule "Antenna copper pad keepout"
+  (condition "A.Type == 'Pad' && A.Pad_Type != 'NPTH, mechanical' && A.intersectsArea('Host antenna copper keepout')")
+  (constraint disallow pad))

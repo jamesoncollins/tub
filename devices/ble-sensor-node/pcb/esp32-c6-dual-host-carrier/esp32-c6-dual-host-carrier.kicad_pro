@@ -76,16 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "items_not_allowed|102540000|102540000|8a9ca1ae-fc60-4654-9f52-14340f123448|00000000-0000-0000-0000-000000000000",
-          "Nonplated mounting drill; no copper is introduced in antenna keepout."
-        ],
-        [
-          "items_not_allowed|120320000|102540000|267af9e2-963c-4ebe-9368-85233e251144|00000000-0000-0000-0000-000000000000",
-          "Nonplated mounting drill; no copper is introduced in antenna keepout."
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
