@@ -1,0 +1,18 @@
+(version 1)
+
+# The carrier accepts one of the two dedicated host rows per assembly.
+# Keep copper and drill clearance checks active for both rows.
+(rule "Alternate host header courtyards"
+  (condition "(A.Reference == 'J6' && B.Reference == 'J10') || (A.Reference == 'J10' && B.Reference == 'J6')")
+  (constraint courtyard_clearance (min -1.10mm)))
+
+# Only the mounting hardware for the fitted host is installed.
+(rule "Alternate host mounting hardware courtyards"
+  (condition "(A.Reference == 'H1' && B.Reference == 'H7') || (A.Reference == 'H7' && B.Reference == 'H1') || (A.Reference == 'H3' && B.Reference == 'H5') || (A.Reference == 'H5' && B.Reference == 'H3') || (A.Reference == 'H4' && B.Reference == 'H6') || (A.Reference == 'H6' && B.Reference == 'H4')")
+  (constraint courtyard_clearance (min -2mm)))
+
+# Nonplated mounting holes introduce no copper. Keep all electrical pads outside the antenna keepout.
+(rule "Antenna copper pad keepout"
+  (condition "A.Type == 'Pad' && A.Pad_Type != 'NPTH, mechanical' && A.intersectsArea('Host antenna copper keepout')")
+  (constraint disallow pad))
+

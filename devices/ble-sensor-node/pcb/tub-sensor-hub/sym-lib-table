@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "copper-lcsc")(type "KiCad")(uri "${KIPRJMOD}/libs/copper-lcsc.kicad_sym")(options "")(descr "LCSC/JLCPCB parts imported by Copper (source: JLCEDA/EasyEDA Official Library)"))
+  (lib (name "thing-plus")(type "KiCad")(uri "${KIPRJMOD}/libs/thing-plus.kicad_sym")(options "")(descr "FeatherWing header pinout for SparkFun Thing Plus ESP32-C6 DEV-22924"))
+)

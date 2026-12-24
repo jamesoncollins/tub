@@ -24717,7 +24717,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "0e991999-3f41-4796-becc-d124e434a116")
 		(property "Reference" "J10"
 			(at 81.28 284.48 0)

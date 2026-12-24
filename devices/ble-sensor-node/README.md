@@ -1,18 +1,21 @@
 # BLE sensor node
 
-The SparkFun Thing Plus ESP32-C6 runs the node firmware and publishes temperature and flow readings over BLE. The FeatherWing adds the interfaces for the YF-G1 flow meter and clip-on pipe temperature probes.
+The ESP32-C6 host publishes temperature and flow readings over BLE. The FeatherWing adds the interfaces for the YF-G1 flow meter and clip-on pipe temperature probes.
 
 See the [device BOM](BOM.md) for the parts needed to build and install one node.
 
 Open the [FeatherWing project](pcb/esp32-c6-featherwing/esp32-c6-featherwing.kicad_pro) in KiCad 10. The two-layer prototype layout includes the Thing Plus headers, switched 5 V supply, protected meter pulse input, filtered ADS1015 inputs, and a header for a local wake button. J8 selects between 3.3 V rail sensing and a fourth analog input. The board still needs a physical stack-fit and bring-up check. See the [board requirements](pcb/esp32-c6-featherwing/requirements.md) for layout and assembly details and the [system architecture](../../docs/architecture.md) for how the node fits into the system.
 
-The [dual-host carrier](pcb/esp32-c6-dual-host-carrier/README.md) adds a three-row footprint for the Thing Plus or FireBeetle 2 ESP32-C6 and a carrier-mounted Qwiic connector.
+The [dual-host carrier](pcb/esp32-c6-dual-host-carrier/README.md) supports three boards with two header layouts and a shared Qwiic connector. Fit one host at a time.
 
-![Top-view alignment for both hosts, showing their header rows, solder-jumper settings, and mounting holes.](pcb/esp32-c6-dual-host-carrier/host-alignment.svg)
+- SparkFun Thing Plus ESP32-C6 and [ThingPulse ePulse Feather C6](https://thingpulse.com/product/epulse-feather-low-power-esp32-c6/) use J6/J7 and the TP jumper settings. The [ePulse pin map and GPIO5 checks](pcb/esp32-c6-dual-host-carrier/README.md#thingpulse-epulse-feather-c6) are specific to that board.
+- DFRobot FireBeetle 2 ESP32-C6 uses J10/J7 and the FB settings.
+
+![Top-view alignment for Thing Plus and FireBeetle, showing their header rows, solder-jumper settings, and mounting holes.](pcb/esp32-c6-dual-host-carrier/host-alignment.svg)
 
 ## Host board reference drawings
 
-These are the two ESP32-C6 development boards supported by the dual-host carrier. Select an image to view it at full resolution.
+The drawings below cover Thing Plus and FireBeetle. See the [ThingPulse pinout and schematic](https://github.com/ThingPulse/thingpulse-devices/tree/master/epulse-feather-c6) for the ePulse. Select an image to view it at full resolution.
 
 | SparkFun Thing Plus ESP32-C6 (DEV-22924) | DFRobot FireBeetle 2 ESP32-C6 (DFR1075) |
 | --- | --- |
