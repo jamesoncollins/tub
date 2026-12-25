@@ -1,0 +1,44 @@
+(footprint
+"SolderJumper_2_Open_P1.2mm"
+(version 20241229)
+(layer "F.Cu")
+(descr "Open solder jumper, 0.30 mm gap, common mask opening, no paste")
+(tags "solder jumper open")
+(zone_connect 1)
+(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+(duplicate_pad_numbers_are_jumpers no)
+(pad
+"1"
+smd
+roundrect
+(at -0.6 0)
+(size 0.9 0.9)
+(layers "F.Cu" "F.Mask")
+(zone_connect 2)
+(uuid "034e09b5-2ab4-4fba-a16c-26e648c10a12")
+(roundrect_rratio 0.1))
+(pad
+"2"
+smd
+roundrect
+(at 0.6 0)
+(size 0.9 0.9)
+(layers "F.Cu" "F.Mask")
+(zone_connect 2)
+(uuid "4007ccb4-c695-4b01-9c76-1743c2fbbc1c")
+(roundrect_rratio 0.1))
+(embedded_fonts no)
+(fp_rect
+(start -1.30 -0.70)
+(end 1.30 0.70)
+(stroke (width 0.05) (type solid))
+(fill no)
+(layer "F.CrtYd")
+(uuid "3a1ddc0c-9221-4379-948f-921165c7c2aa"))
+(fp_rect
+(start -0.15 -0.35)
+(end 0.15 0.35)
+(stroke (width 0) (type default))
+(fill yes)
+(layer "F.Mask")
+(uuid "beb8f324-7168-46c5-8d04-4393cce4c454")))
