@@ -1,5 +1,20 @@
 # BLE sensor node BOM
 
+## Sensor hub Rev B — ordered probes
+
+Finglai lists this order as awaiting shipment. All six probes are 10 kΩ B3950 NTCs for the [Rev B sensor hub](pcb/tub-sensor-hub/README.md#temperature-inputs). Connect each probe to G and D, leaving P unused. Two of the eight inputs remain available if all six probes go on one hub.
+
+| Finglai part | Cable | Qty ordered | Unit USD | Total USD |
+| --- | ---: | ---: | ---: | ---: |
+| FTARP03-NTC-D6L50R10B3950S1 | 1 m | 2 | $3.55 | $7.10 |
+| FTARP03-NTC-D6L50R10B3950S3 | 3 m | 2 | $5.32 | $10.64 |
+| FTARP03-NTC-D6L50R10B3950S10 | 10 m | 2 | $8.27 | $16.54 |
+| Probe subtotal | | 6 | | $34.28 |
+| YunExpress Standard shipping | | | | $32.78 |
+| **Order total including tax** | | | | **$67.06** |
+
+## Earlier four-input carrier
+
 **SparkFun prototype** · [DigiKey parts and assembly notes](digikey-order.md) · [Order CSV](digikey-order.csv). The CSV covers three nodes, each with two pipe probes and three 3 ft sensor extensions. Use small heat-shrink from home.
 
 Quantities are per assembled node. The current Wing has one flow input and four configurable analog inputs used for temperature in the Tub Monitor build. The number of nodes and how they cover the inlet and outlet are still open. [System architecture](../../docs/architecture.md)

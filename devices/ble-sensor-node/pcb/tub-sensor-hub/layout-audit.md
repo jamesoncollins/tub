@@ -1,6 +1,6 @@
 # Rev B sensor hub layout audit
 
-Board `tub-sensor-hub.kicad_pcb` · SHA-256 `fc4d2166187f1afa88e7066d024c558ae8c39c83560626210ce57a45f4ab37e3`
+Board `tub-sensor-hub.kicad_pcb` · SHA-256 `04730f77b1cd5e29ff1e15e85509886c30caee1e2132879197134b91fc86ec2b`
 
 Dimensions in mm, measured from KiCad's absolute origin. Review prompts only. See [audit notes](README.md#layout-audit) for thresholds and limitations.
 
@@ -10,17 +10,17 @@ Priority marks the first items to inspect. Info includes conservative thresholds
 
 ### Review (12)
 
-- **+3V3** 51.24 mm below 0.3 mm, min 0.20 mm, longest narrow segment starts (88.04, 182.91)
+- **+3V3** 54.62 mm below 0.3 mm, min 0.20 mm, longest narrow segment starts (88.04, 182.91)
 - **DQ3** B.Cu over In2 power gap · ~0.40 mm near (151.73, 133.93)
 - **DQ4** B.Cu over In2 power gap · ~0.40 mm near (151.73, 150.03)
 - **DQ6** B.Cu over In2 power gap · ~0.30 mm near (146.08, 184.93)
 - **DQ8** B.Cu over In2 power gap · ~0.35 mm near (117.10, 185.00)
 - **FB_3V3** 7.03 mm below 0.3 mm, min 0.25 mm, longest narrow segment starts (100.07, 135.58)
 - **FB_VIN** B.Cu over In2 power gap · ~0.25 mm near (91.84, 142.98), ~0.25 mm near (91.84, 150.26)
-- **I2C_SCL** 3 vias on 106.91 mm of track
-- **I2C_SDA** 4 vias on 130.98 mm of track
+- **I2C_SCL** 3 vias on 106.75 mm of track
 - **OW_VCC** 8.64 mm below 0.3 mm, min 0.20 mm, longest narrow segment starts (103.60, 187.27)
-- **V_USB** 24.42 mm below 0.3 mm, min 0.20 mm, longest narrow segment starts (89.83, 147.36). Total 50.40 mm vs pad tree 29.01 mm (1.74x)
+- **SW_5V** 1.93 mm below 0.3 mm, min 0.20 mm, longest narrow segment starts (82.42, 146.40)
+- **V_USB** 24.42 mm below 0.3 mm, min 0.20 mm, longest narrow segment starts (89.83, 147.36). Total 50.70 mm vs pad tree 29.41 mm (1.72x)
 - **WAKE_BTN_N** B.Cu over In2 power gap · ~0.25 mm near (94.07, 150.02), ~0.35 mm near (97.11, 142.74)
 
 ### Optional (1)
@@ -38,21 +38,21 @@ Priority marks the first items to inspect. Info includes conservative thresholds
 - **DQ6** Layer changes farther than 3 mm from a GND via — 1, worst 3.80 mm at (132.07, 170.92)
 - **DQ7** Total 35.76 mm vs pad tree 19.93 mm (1.79x)
 - **DQ8** Layer changes farther than 3 mm from a GND via — 1, worst 5.62 mm at (135.82, 172.79)
+- **EP_SCL** Layer changes farther than 3 mm from a GND via — 1, worst 4.90 mm at (109.60, 112.70)
 - **EXT_SCL** Layer changes farther than 3 mm from a GND via — 1, worst 14.84 mm at (100.19, 184.99)
 - **EXT_SDA** Layer changes farther than 3 mm from a GND via — 1, worst 10.97 mm at (95.75, 184.29)
 - **FB_FLOW_PULSE** Layer changes farther than 3 mm from a GND via — 1, worst 9.68 mm at (108.96, 125.57)
-- **FB_WAKE_N** Layer changes farther than 3 mm from a GND via — 1, worst 10.98 mm at (114.92, 124.70)
-- **I2C_SCL** Layer changes farther than 3 mm from a GND via — 3, worst 13.74 mm at (104.04, 109.00)
-- **I2C_SDA** Layer changes farther than 3 mm from a GND via — 3, worst 18.28 mm at (109.80, 111.43)
+- **FB_WAKE_N** Layer changes farther than 3 mm from a GND via — 1, worst 8.53 mm at (114.92, 124.70)
+- **I2C_SCL** Layer changes farther than 3 mm from a GND via — 3, worst 9.38 mm at (104.04, 109.00)
+- **I2C_SDA** Layer changes farther than 3 mm from a GND via — 1, worst 4.82 mm at (129.75, 142.67)
 - **OW1** Total 86.72 mm vs pad tree 49.03 mm (1.77x)
 - **OW2** Total 65.06 mm vs pad tree 33.35 mm (1.95x)
 - **OW6** Layer changes farther than 3 mm from a GND via — 2, worst 3.83 mm at (141.55, 167.53)
 - **OW7** Layer changes farther than 3 mm from a GND via — 2, worst 7.25 mm at (136.98, 174.71)
 - **OW8** Layer changes farther than 3 mm from a GND via — 1, worst 7.80 mm at (124.26, 175.54)
-- **SW_5V** 0.75 mm below 0.3 mm, min 0.20 mm, longest narrow segment starts (110.32, 142.00)
-- **SW_5V_EN** 4 vias on 30.63 mm of track. Total 30.63 mm vs pad tree 17.24 mm (1.78x)
+- **SW_5V_EN** 4 vias on 30.03 mm of track. Total 30.03 mm vs pad tree 15.69 mm (1.91x)
 - **TP_5V_EN** Layer changes farther than 3 mm from a GND via — 1, worst 8.98 mm at (117.77, 128.96)
-- **TP_SCL** Layer changes farther than 3 mm from a GND via — 1, worst 17.82 mm at (108.23, 109.58)
+- **TP_SCL** Layer changes farther than 3 mm from a GND via — 1, worst 5.17 mm at (108.23, 109.58)
 - **WAKE_BTN_N** Layer changes farther than 3 mm from a GND via — 2, worst 13.93 mm at (76.21, 178.50)
 
 ## Local capacitor paths
@@ -94,7 +94,7 @@ Totals include branches and optional routing. Zone copper and via barrels are ex
 
 | Net | Track length | Min width | Vias | Length / pad tree |
 |---|---:|---:|---:|---:|
-| +3V3 | 60.64 | 0.20 | 12 | — |
+| +3V3 | 64.02 | 0.20 | 13 | — |
 | AIN0 | 9.12 | 0.20 | 0 | 1.12 |
 | AIN0_IN | 4.80 | 0.20 | 0 | 1.08 |
 | AIN1 | 7.57 | 0.20 | 0 | 1.05 |
@@ -111,8 +111,8 @@ Totals include branches and optional routing. Zone copper and via barrels are ex
 | DQ6 | 44.05 | 0.20 | 1 | 1.35 |
 | DQ7 | 35.76 | 0.20 | 0 | 1.79 |
 | DQ8 | 47.24 | 0.20 | 1 | 1.22 |
-| EP_SCL | 9.56 | 0.20 | 0 | 1.03 |
-| EP_SDA | 33.14 | 0.20 | 0 | 1.24 |
+| EP_SCL | 10.38 | 0.20 | 1 | 1.05 |
+| EP_SDA | 32.80 | 0.20 | 0 | 1.24 |
 | EXT_SCL | 81.95 | 0.20 | 1 | 1.11 |
 | EXT_SDA | 83.00 | 0.20 | 1 | 1.10 |
 | F1_FILT | 13.86 | 0.20 | 0 | 1.03 |
@@ -122,12 +122,18 @@ Totals include branches and optional routing. Zone copper and via barrels are ex
 | F3_FILT | 13.86 | 0.20 | 0 | 1.03 |
 | F3_RAW | 18.95 | 0.20 | 0 | 1.05 |
 | FB_3V3 | 7.03 | 0.25 | 0 | 1.23 |
-| FB_5V_EN | 12.63 | 0.20 | 0 | 1.09 |
-| FB_FLOW_PULSE | 18.21 | 0.20 | 1 | 1.09 |
-| FB_VIN | 25.70 | 0.40 | 1 | 1.11 |
-| FB_WAKE_N | 14.90 | 0.20 | 1 | 1.10 |
-| I2C_SCL | 106.91 | 0.20 | 3 | 1.13 |
-| I2C_SDA | 130.98 | 0.20 | 4 | 1.32 |
+| FB_5V_EN | 13.47 | 0.20 | 0 | 1.13 |
+| FB_FLOW_PULSE | 19.05 | 0.20 | 1 | 1.11 |
+| FB_VIN | 26.55 | 0.40 | 1 | 1.14 |
+| FB_WAKE_N | 15.81 | 0.20 | 1 | 1.21 |
+| I2C_SCL | 106.75 | 0.20 | 3 | 1.15 |
+| I2C_SDA | 124.53 | 0.20 | 2 | 1.28 |
+| LED_A | 2.26 | 0.20 | 0 | 1.08 |
+| LED_AN1 | 1.99 | 0.20 | 0 | 1.00 |
+| LED_AN2 | 1.99 | 0.20 | 0 | 1.00 |
+| LED_AN3 | 1.99 | 0.20 | 0 | 1.00 |
+| LED_AN4 | 1.99 | 0.20 | 0 | 1.00 |
+| LED_B | 2.05 | 0.20 | 0 | 1.04 |
 | NTC1 | 10.18 | 0.20 | 0 | 1.33 |
 | NTC2 | 7.55 | 0.20 | 0 | 1.40 |
 | NTC3 | 7.68 | 0.20 | 0 | 1.42 |
@@ -148,25 +154,25 @@ Totals include branches and optional routing. Zone copper and via barrels are ex
 | PULL1 | 3.61 | 0.20 | 0 | 1.08 |
 | PULL2 | 3.61 | 0.20 | 0 | 1.08 |
 | PULL3 | 3.61 | 0.20 | 0 | 1.08 |
-| PULSE1 | 31.82 | 0.20 | 0 | 1.08 |
+| PULSE1 | 28.36 | 0.20 | 0 | 1.05 |
 | PULSE2 | 16.72 | 0.20 | 0 | 1.42 |
 | PULSE3 | 27.94 | 0.20 | 0 | 1.10 |
 | PWR_VIN_OR | 20.17 | 0.30 | 0 | 1.16 |
 | QWIIC_V | 5.18 | 0.20 | 0 | 1.07 |
-| SW_5V | 46.79 | 0.20 | 2 | — |
-| SW_5V_EN | 30.63 | 0.20 | 4 | 1.78 |
+| SW_5V | 47.96 | 0.20 | 3 | — |
+| SW_5V_EN | 30.03 | 0.20 | 4 | 1.91 |
 | SW_5V_FB | 7.45 | 0.20 | 0 | 1.20 |
 | SW_5V_L1 | 2.67 | 0.30 | 0 | 1.06 |
 | SW_5V_L2 | 2.67 | 0.30 | 0 | 1.06 |
-| TP_5V_EN | 21.93 | 0.20 | 1 | 1.32 |
-| TP_FLOW_PULSE | 16.22 | 0.20 | 0 | 1.27 |
-| TP_SCL | 9.43 | 0.20 | 1 | 1.03 |
-| TP_SDA | 6.09 | 0.20 | 0 | 1.11 |
-| TP_WAKE_N | 13.63 | 0.20 | 0 | 1.27 |
+| TP_5V_EN | 22.90 | 0.20 | 1 | 1.44 |
+| TP_FLOW_PULSE | 17.19 | 0.20 | 0 | 1.42 |
+| TP_SCL | 10.42 | 0.20 | 1 | 1.06 |
+| TP_SDA | 7.08 | 0.20 | 0 | 1.14 |
+| TP_WAKE_N | 15.00 | 0.20 | 0 | 1.52 |
 | VIN5 | 13.91 | 0.40 | 0 | 1.03 |
-| VIN_LINK | 8.05 | 0.40 | 0 | 0.96 |
+| VIN_LINK | 6.77 | 0.40 | 0 | 1.04 |
 | VREF2V048 | 164.01 | 0.20 | 2 | 1.42 |
 | V_BATT | 4.05 | 0.80 | 0 | 1.07 |
-| V_USB | 50.40 | 0.20 | 0 | 1.74 |
-| WAKE_BTN_N | 75.86 | 0.20 | 2 | 1.11 |
+| V_USB | 50.70 | 0.20 | 0 | 1.72 |
+| WAKE_BTN_N | 74.88 | 0.20 | 2 | 1.13 |
 | WAKE_BTN_RAW | 10.15 | 0.20 | 0 | 1.03 |

@@ -25,13 +25,15 @@ Connector values identify physical parts. The schematic displays the separate Fu
 
 Fit J7 on the back and **only one** of J6 or J10. Use the matching mounting holes. J10 takes a 14-position 2.54 mm header. Hand solder the rear headers. Leave J14 unpopulated unless ADC expansion is needed. Leave J13 unpopulated for USB or battery power. Fit the other components on the front. Check the KF301 wire openings against the enclosure and the actual host USB clearance before ordering. J13 and J14 are factory DNP and excluded from the BOM and placement files. For the optional J12 input, hand fit a 1×2 header and a removable 2.54 mm shunt at J13.
 
-| Host | Rear row with J7 | Bridge for USB | Optional J12 power only | Leave open |
-| --- | --- | --- | --- | --- |
-| SparkFun Thing Plus C6 (default) | J6 | JP30, JP32, JP34, JP36, JP37 | JP40 | JP31, JP33, JP35, JP38, JP39, JP41 |
-| FireBeetle 2 C6 | J10 | JP31, JP33, JP35 | JP41 | JP30, JP32, JP34, JP36–JP40 |
-| ePulse Feather C6 | J6 | JP30, JP32, JP34, JP38, JP39 | None | JP31, JP33, JP35, JP36, JP37, JP40, JP41 |
+All six three-pad selectors ship open, without paste. With the front facing you and the board title at the top, **1–2 bridges upward** and **2–3 bridges downward**. Pad 2 is common. Disconnect power and wick away the previous bridge before changing hosts. Never bridge all three pads.
 
-Confirm host revision and continuity before power-up. J10.12 and J10.13 connect directly to the private bus. J6, J7 and J10 are all factory DNP and excluded from the BOM and placement files. Source J7 and the selected rear row separately for hand assembly. JP30–JP41 and JP50–JP58 ship open with no solder paste. With power off, bridge the selected pads by hand and check continuity. Use solder wick to reopen a pair before changing hosts. JP40 and JP41 only select the optional J12 power path and may both stay open for USB power.
+| Host | Rear row with J7 | JP30 enable, JP32 flow 1, JP34 wake | JP36 SDA and JP37 SCL | JP40 for USB or battery | JP40 for optional J12 only |
+| --- | --- | --- | --- | --- | --- |
+| SparkFun Thing Plus C6 | J6 | 1–2 | 1–2 | Open | 1–2 |
+| FireBeetle 2 C6 | J10 | 2–3 | Open | Open | 2–3 |
+| ePulse Feather C6 | J6 | 1–2 | 2–3 | Open | Unsupported, leave open |
+
+J10.12 and J10.13 connect directly to the private bus. J6, J7 and J10 are factory DNP. Source J7 and the selected row separately for hand assembly. Check continuity with the host removed. Leave JP50–JP58 open for thermistors.
 
 | Function | Carrier pins | Thing Plus GPIO | FireBeetle GPIO | ePulse GPIO |
 | --- | --- | --- | --- | --- |
@@ -44,6 +46,27 @@ Confirm host revision and continuity before power-up. J10.12 and J10.13 connect 
 | Wake to ground | J7.11 or J7.4 | 1 | 1 | 1 |
 
 Leave the Thing Plus microSD slot empty (GPIO18). Verify boot with both high and low flow inputs, GPIO4/5 strap states, host pull-ups, ePulse fuel alert and FireBeetle GPIO6 series resistance. Check GPIOs for startup contention. Validate simultaneous operation of both I²C controllers.
+
+## Low-current indicators
+
+All four LEDs use [Kento KT-0603R](https://jlcpcb.com/partdetail/C2286) with the cathode on pad 1 (left on the board). Check polarity in the assembler preview. The LED and both resistor values were listed as JLCPCB Basic.
+
+| Mark | LED | Feed | Series resistor | Approx. on current |
+| --- | --- | --- | --- | --- |
+| 3V3 | D30 | Logic rail | R80 [22 kΩ](https://jlcpcb.com/partdetail/C31850) | 68 µA |
+| SW5 | D31 | Switched meter rail | R81 [47 kΩ](https://jlcpcb.com/partdetail/C25819) | 67 µA |
+| A | D32 | J7.2 | R82 22 kΩ | 68 µA |
+| B | D33 | J7.5 | R83 22 kΩ | 68 µA |
+
+Estimates assume 1.8 V forward voltage and 4.93 V meter power. Verify visibility on the prototype. D30 draws current whenever 3.3 V is present, including sleep. Omit R80 for minimum standby current. Drive GPIOs high to light and low to extinguish.
+
+| Host | A | B |
+| --- | --- | --- |
+| [FireBeetle](https://dfimg.dfrobot.com/5d57611a3416442fa39bffca/wiki/bed69691f668193cd504fca7d44d4dd1.pdf) | GPIO14 | GPIO18 |
+| [Thing Plus](../../../../docs/dual-host-review.md) | GPIO16 | GPIO20 |
+| [ePulse](https://github.com/ThingPulse/thingpulse-devices/blob/master/epulse-feather-c6/Schematic-ePulse-Feather-C6.pdf) | GPIO16 | GPIO18 |
+
+A shares UART TX on Thing Plus and ePulse and can light during boot or idle high. Release the UART before driving A independently. Keep competing SPI, microSD and GDI functions disabled when using these pins as indicators.
 
 ## Power and display
 

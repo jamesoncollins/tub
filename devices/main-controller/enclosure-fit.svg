@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 824" width="1120" height="824">
+<title>Tub Monitor • Hammond 1554V2GY fit study</title>
+<desc>Rear-mounted CrowPanel with perimeter seal. Two independent multi-cable entries flank a bottom USB inlet. Concept drawing only.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#173345;font-size:16px}.h{font-size:24px;font-weight:bold}.s{font-size:14px}.k{letter-spacing:1.5px;font-size:14px;font-weight:bold;fill:#006963}.b{font-weight:bold}.w{fill:#fff}.t{fill:#91f0da}.c{text-anchor:middle}.l{stroke:#486470;stroke-width:1.6;fill:none}</style>
+<rect width="1120" height="824" fill="#f6f8f9"/>
+<text x="42" y="44" class="h">Tub Monitor   /   Enclosure fit study</text>
+<text x="1076" y="42" class="k" text-anchor="end">CONCEPT ONLY   •   DIMENSIONS IN MM</text>
+<path d="M42 63H1078" class="l"/>
+<text x="42" y="99" class="k">01   FRONT   /   HAMMOND 1554V2GY</text>
+<g transform="translate(42,126) scale(2.4)">
+<rect width="240" height="160" rx="5" fill="#dde6ea" stroke="#476373"/>
+<circle cx="6.5" cy="6.5" r="2.4" fill="#8196a2"/><circle cx="6.5" cy="153.5" r="2.4" fill="#8196a2"/><circle cx="233.5" cy="6.5" r="2.4" fill="#8196a2"/><circle cx="233.5" cy="153.5" r="2.4" fill="#8196a2"/>
+<rect x="31.55" y="28" width="176.9" height="104" rx="3" fill="none" stroke="#486470" stroke-dasharray="3 2" stroke-width=".65"/>
+<rect x="37.55" y="30" width="164.9" height="100" fill="#127868"/>
+<rect x="43.15" y="37.32" width="156.6" height="89.08" fill="#163345"/>
+</g>
+<text x="333" y="305" class="t c b">7-inch CrowPanel</text>
+<text x="333" y="335" class="w c">155 × 87 active area</text>
+<text x="330" y="481" class="c">240 × 160 lid   /   90.5 overall depth</text>
+<text x="660" y="99" class="k">02   REAR MOUNT   /   EDGE SECTION</text>
+<text x="660" y="136" class="s">Outside</text>
+<path d="M660 156H860L885 181V210H660Z" fill="#dde6ea" stroke="#476373"/>
+<rect x="811" y="210" width="64" height="12" fill="#dd8d31"/>
+<rect x="800" y="222" width="270" height="21" fill="#127868"/>
+<rect x="800" y="243" width="270" height="35" fill="#163345"/>
+<rect x="747" y="284" width="323" height="12" fill="#477890"/>
+<path d="M680 209V317H789V296" stroke="#65727b" stroke-width="14" fill="none"/>
+<text x="712" y="190" class="s">Lid</text>
+<text x="909" y="186" class="s">Exposed touch face</text>
+<text x="900" y="238" class="s w">Glass</text>
+<text x="900" y="266" class="s w">LCD</text>
+<text x="900" y="318" class="s">PCB</text>
+<text x="661" y="354" class="b">Rear retainer with compression stops</text>
+<text x="661" y="383">Orange   /   Continuous gasket on black border</text>
+<text x="661" y="410">Green   /   Glass outline, 164.9 × 100</text>
+<text x="661" y="437">Dashed   /   PCB outline, 176.9 × 104</text>
+<text x="661" y="474" class="s">Section exaggerated. Clear the ribbon cables.</text>
+<text x="661" y="494" class="s">Match the window to the offset printed border.</text>
+<text x="42" y="552" class="k">03   BOTTOM   /   PROPOSED ENTRY LOCATIONS</text>
+<rect x="42" y="574" width="576" height="48" rx="4" fill="#dde6ea" stroke="#476373"/>
+<text x="330" y="604" class="s c">Lid skirt   •   keep clear</text>
+<rect x="42" y="622" width="576" height="169.2" rx="4" fill="#e8edef" stroke="#476373"/>
+<circle cx="150" cy="705" r="49" fill="#163345"/><circle cx="177.61475922676237" cy="716.4384077933926" r="7" fill="#91f0da"/><circle cx="161.43840779339254" cy="732.6147592267623" r="7" fill="#91f0da"/><circle cx="138.56159220660746" cy="732.6147592267623" r="7" fill="#91f0da"/><circle cx="122.38524077323764" cy="716.4384077933926" r="7" fill="#91f0da"/><circle cx="122.38524077323764" cy="693.5615922066074" r="7" fill="#91f0da"/><circle cx="138.56159220660746" cy="677.3852407732377" r="7" fill="#91f0da"/><circle cx="161.43840779339254" cy="677.3852407732377" r="7" fill="#667788"/><circle cx="177.61475922676235" cy="693.5615922066074" r="7" fill="#667788"/><circle cx="330" cy="705" r="36" fill="#163345"/><rect x="310" y="697" width="40" height="16" rx="8" fill="#91f0da"/><circle cx="510" cy="705" r="45" fill="#163345"/><circle cx="529.4100811435708" cy="724.4100811435708" r="9" fill="#91f0da"/><circle cx="490.5899188564293" cy="724.4100811435708" r="9" fill="#91f0da"/><circle cx="490.5899188564293" cy="685.5899188564292" r="9" fill="#91f0da"/><circle cx="529.4100811435708" cy="685.5899188564292" r="9" fill="#667788"/>
+<text x="150" y="780" class="s c b">Temperature</text><text x="330" y="780" class="s c b">USB power</text><text x="510" y="780" class="s c b">Flow</text>
+<text x="661" y="603" class="b">Six probes and three flow meters</text>
+<text x="661" y="638">M32   /   LAPP eight-way seal shown</text>
+<text x="661" y="667">USB   /   Inlet and sealing cap to be selected</text>
+<text x="661" y="696">M25   /   icotek four-way seal shown</text>
+<text x="661" y="737" class="s">Fittings are schematic. Check the actual cable jackets,</text>
+<text x="661" y="758" class="s">back nuts, plugs and internal ribs before drilling.</text>
+<text x="661" y="789" class="k">DO NOT USE AS A CUTTING TEMPLATE</text>
+</svg>
