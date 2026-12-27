@@ -1,0 +1,6 @@
+menu "Rev B hub"
+    config HUB_PANEL_ADDRESS
+        hex "J11 seven-bit test address"
+        range 0x08 0x77
+        default 0x32
+endmenu

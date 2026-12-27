@@ -4,6 +4,7 @@ from collections import defaultdict
 from dataclasses import dataclass
 from hashlib import sha256
 from heapq import heappop, heappush
+from itertools import combinations
 from math import ceil, dist, inf
 from pathlib import Path
 import re
@@ -82,7 +83,11 @@ def shortest(graph, start):
 def local_routes(traces, pads, vias):
     """Front copper only. Join ends within a pad, plus collinear T junctions."""
     graph = defaultdict(list)
-    points = {p for t in traces for p in (t.a, t.b)} | set(vias)
+    radii = defaultdict(int)
+    for t in traces:
+        for p in (t.a, t.b):
+            radii[p] = max(radii[p], round(t.width * 500000))
+    points = set(radii) | set(vias)
     points.update(xy(p.GetPosition()) for p in pads)
 
     def join(a, b):
@@ -96,7 +101,7 @@ def local_routes(traces, pads, vias):
     for pad in pads:
         center = xy(pad.GetPosition())
         for p in points:
-            if p != center and pad.HitTest(vector(p)):
+            if p != center and pad.HitTest(vector(p), radii[p]):
                 join(center, p)
     return graph
 
@@ -289,12 +294,77 @@ def plane_checks(data, add):
     return stats
 
 
+def overlap(a, b):
+    """Shared projected length of parallel, overlapping same-net copper in mm."""
+    if (a.net, a.side) != (b.net, b.side) or not a.length or not b.length:
+        return 0
+    ux, uy = ((end-start)/a.length for start, end in zip(a.a, a.b))
+    x, y = a.a
+    offsets = [ux*(py-y) - uy*(px-x) for px, py in (b.a, b.b)]
+    if abs(offsets[0]-offsets[1]) > 1e-6 or abs(offsets[0]) >= (a.width+b.width)/2:
+        return 0
+    lo, hi = sorted(ux*(px-x) + uy*(py-y) for px, py in (b.a, b.b))
+    return max(0, min(a.length, hi) - max(0, lo))
+
+
+def plane_links(tracks, contacts):
+    """Shortest surface links between successive plane contacts, including bends."""
+    graph = local_routes(tracks, [], contacts)
+    for start in sorted(contacts):
+        # Stop at other contacts so a daisy chain produces only adjacent pairs.
+        paths = shortest({p: edges for p, edges in graph.items()
+                          if p == start or p not in contacts}, start)
+        for end in sorted(contacts):
+            if start < end and end in paths:
+                yield start, end, paths[end]
+
+
+def routing_checks(data, add):
+    pads, vias, traces, fills, _, _, _ = data
+    for net, tracks in sorted(traces.items()):
+        for side in ("F.Cu", "B.Cu"):
+            runs = [t for t in tracks if t.side == side]
+            if not runs:
+                continue
+            for a, b in combinations(runs, 2):
+                length = overlap(a, b)
+                if length > .25:
+                    add("review", net, f"{side} parallel overlap {mm(length)} near "
+                        f"{fmt(min((a,b), key=lambda t: t.length).a)}")
+            if net in fills:
+                contacts = set(vias[net]) | {xy(p.GetPosition()) for p in pads[net]
+                                              if p.GetAttribute() == k.PAD_ATTRIB_PTH}
+                for fill in fills[net]:
+                    covered = {p for p in contacts if fill.Contains(vector(p))}
+                    for a, b, length in plane_links(runs, covered):
+                        if length >= 1:
+                            add("info", net, f"{side} links plane contacts {fmt(a)} to "
+                                f"{fmt(b)} over {mm(length)}. Check local bypass needs")
+                if side == "F.Cu":
+                    distant = [p for p in pads[net] if p.GetAttribute() == k.PAD_ATTRIB_SMD
+                               and p.IsOnLayer(k.F_Cu) and nearest(xy(p.GetPosition()), contacts) > 4]
+                    if distant:
+                        pad = max(distant, key=lambda p: nearest(xy(p.GetPosition()), contacts))
+                        point = xy(pad.GetPosition())
+                        under = any(fill.Contains(vector(point)) for fill in fills[net])
+                        hint = "check for a closer via" if under else "outside local plane fill"
+                        add("info", net, f"{len(distant)} pad{'s' if len(distant) != 1 else ''} "
+                            f"over 4 mm from a plane contact, farthest "
+                            f"{mm(nearest(point, contacts))} at {fmt(point)} ({hint})")
+            elif net not in POWER:
+                axis = 0 if side == "F.Cu" else 1
+                wrong = [t for t in runs if t.a[axis] == t.b[axis] and t.length >= 6]
+                if wrong:
+                    longest = max(wrong, key=lambda t: t.length)
+                    add("info", net, f"{side} {len(wrong)} long "
+                        f"{'vertical' if axis == 0 else 'horizontal'} run{'s' if len(wrong) > 1 else ''}, "
+                        f"longest {mm(longest.length)} at {fmt(longest.a)}")
+
+
 def trace_checks(data, add):
     pads, vias, traces, fills, _, _, _ = data
     rows = []
     for net, tracks in sorted(traces.items()):
-        if net == "GND":
-            continue
         length = sum(t.length for t in tracks)
         direct = tree_length(xy(p.GetPosition()) for p in pads[net])
         ratio = length / direct if direct and net not in fills else None
@@ -304,7 +374,7 @@ def trace_checks(data, add):
         if ratio and ratio > DETOUR and length - direct > 5:
             level = "review" if net in POWER or EDGE.match(net) else "info"
             add(level, net, f"Total {mm(length)} vs pad tree {mm(direct)} ({ratio:.2f}x)")
-        if net in POWER:
+        if net in POWER or net == "GND":
             thin = [t for t in tracks if t.width < POWER_WIDTH]
             if thin:
                 worst = max(thin, key=lambda t: t.length)
@@ -340,6 +410,7 @@ def audit(board):
     def add(level, name, detail):
         findings.append((level, name, detail))
     caps = cap_checks(data, add)
+    routing_checks(data, add)
     routes = trace_checks(data, add)
     switch = switch_checks(data, add)
     stats = plane_checks(data, add)

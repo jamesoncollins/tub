@@ -24,6 +24,9 @@ node_modules/
 **/jlcpcb/schematics-before-plugin-attributes.zip
 
 # Local environment and OS files
+.codex-attachments/
+.vs/
+**/.copper/freerouting.log
 .env
 .env.local
 .DS_Store

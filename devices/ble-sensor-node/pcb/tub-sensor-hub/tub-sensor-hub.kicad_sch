@@ -4209,6 +4209,257 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_3_Bridged12"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_3_Bridged12"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Solder Jumper SPDT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged12*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.016) (xy -1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.016 0.508)
+					(end -0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.508 1.016)
+					(end 0.508 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Jumper:SolderJumper_3_Open"
 			(pin_names
 				(offset 0)
@@ -5742,7 +5993,7 @@
 		)
 		(uuid "485fe684-1eb0-406b-8b0e-a7582424f1cb")
 	)
-	(text "Fit J7 plus J6 or J10. Center pad 2 is common. Bridge up to pad 1 or down to pad 3, never both. All selectors ship open."
+	(text "FireBeetle default. For Thing Plus, cut 1–2 on JP30/32/34/36/37 before bridging 2–3. Never bridge both sides."
 		(exclude_from_sim no)
 		(at 17.78 45.72 0)
 		(effects
@@ -5830,7 +6081,7 @@
 		)
 		(uuid "779458de-eadf-4f5b-b08b-a439d027ca10")
 	)
-	(text "Thing Plus     JP30, JP32, JP34, JP36, JP37: 1–2.    JP40: 1–2 only for J12 power. Keep microSD empty."
+	(text "Thing Plus     JP30/32/34/36/37: 2–3.    JP40: 1–2 only for J12 power. Leave the SparkFun LP jumper at GND."
 		(exclude_from_sim no)
 		(at 17.78 110.49 0)
 		(effects
@@ -5874,7 +6125,7 @@
 		)
 		(uuid "83bed228-0775-4cff-b0b7-e304684381dd")
 	)
-	(text "FireBeetle     JP30, JP32, JP34: 2–3.    JP36 and JP37 open (direct I2C).    JP40: 2–3 only for J12 power."
+	(text "FireBeetle     JP30/32/34/36/37: 1–2 (factory links).    JP40: 2–3 only for J12 power."
 		(exclude_from_sim no)
 		(at 17.78 115.57 0)
 		(effects
@@ -5962,7 +6213,7 @@
 		)
 		(uuid "9b4b2c02-2a20-444a-a42b-05e265310d57")
 	)
-	(text "12     Low-current indicators    /    active high"
+	(text "12     Low-current indicators    /    A and B active low"
 		(exclude_from_sim no)
 		(at 17.78 369.57 0)
 		(effects
@@ -5995,7 +6246,7 @@
 		)
 		(uuid "a98ccf26-2a4f-4d03-81b4-321c9b31bfe6")
 	)
-	(text "A = J7.2    /    B = J7.5     •     FireBeetle GPIO14 / 18     •     Thing Plus GPIO16 / 20     •     ePulse GPIO16 / 18"
+	(text "A / B    •    FireBeetle GPIO14 / 18    •    Thing Plus GPIO15 / 8    •    Drive low to light. Keep GPIO8 high during download reset."
 		(exclude_from_sim no)
 		(at 17.78 398.78 0)
 		(effects
@@ -6061,7 +6312,7 @@
 		)
 		(uuid "d3c2c04a-7bb3-4a9f-8fc5-7f2f72b063bd")
 	)
-	(text "ePulse          JP30, JP32, JP34: 1–2.    JP36, JP37: 2–3.    JP40 open."
+	(text "Private I2C is direct on both hosts. Fit J7 and only one of J6 or J10. Leave JP40 open for USB or battery."
 		(exclude_from_sim no)
 		(at 17.78 120.65 0)
 		(effects
@@ -6556,6 +6807,10 @@
 		(uuid "1a4ba746-2639-4f58-9920-d84236db1380")
 	)
 	(no_connect
+		(at 29.21 157.48)
+		(uuid "1c74dfdd-1906-4fb7-9e06-3a35cda4a658")
+	)
+	(no_connect
 		(at 87.63 81.28)
 		(uuid "1f8c93f8-1e35-4325-9cae-dfa2a1a74755")
 	)
@@ -6588,7 +6843,7 @@
 		(uuid "4762a36f-8ec1-45dc-9952-06c99e8178af")
 	)
 	(no_connect
-		(at 87.63 76.2)
+		(at 87.63 86.36)
 		(uuid "4a4b3a1d-a530-4741-b90b-dca5317f1fca")
 	)
 	(no_connect
@@ -6856,6 +7111,16 @@
 			(type default)
 		)
 		(uuid "0c08b394-c60f-4868-adef-5f103c8a1577")
+	)
+	(wire
+		(pts
+			(xy 48.26 101.6) (xy 55.88 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c0f8b41-e706-4720-aa5f-6931f09e2202")
 	)
 	(wire
 		(pts
@@ -9269,6 +9534,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 101.6) (xy 40.64 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "744b7590-285b-4d4e-9b30-a606eb4da2c8")
+	)
+	(wire
+		(pts
 			(xy 491.49 209.55) (xy 491.49 222.25)
 		)
 		(stroke
@@ -10979,7 +11254,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 86.36) (xy 87.63 86.36)
+			(xy 80.01 76.2) (xy 87.63 76.2)
 		)
 		(stroke
 			(width 0)
@@ -12177,7 +12452,7 @@
 		)
 		(uuid "06423366-0d2e-4501-bd65-6bc850634ee1")
 	)
-	(label "EP_SCL"
+	(label "FB_LED_B"
 		(at 54.61 83.82 0)
 		(effects
 			(font
@@ -12227,7 +12502,7 @@
 		)
 		(uuid "09d4f9d2-6450-4af4-8be7-13062013f54b")
 	)
-	(label "LED_B"
+	(label "FB_LED_B"
 		(at 170.18 68.58 180)
 		(effects
 			(font
@@ -12287,7 +12562,7 @@
 		)
 		(uuid "11706db2-6003-476d-9405-d5f8411d6304")
 	)
-	(label "TP_SCL"
+	(label "I2C_SCL"
 		(at 80.01 68.58 180)
 		(effects
 			(font
@@ -12677,7 +12952,7 @@
 		)
 		(uuid "372373d6-0bd6-4fc2-8428-f5768aeb47f0")
 	)
-	(label "EP_SCL"
+	(label "TP_LED_A"
 		(at 80.01 71.12 180)
 		(effects
 			(font
@@ -12947,7 +13222,7 @@
 		)
 		(uuid "5b5817a0-5353-4297-9432-360600d99f58")
 	)
-	(label "TP_SDA"
+	(label "TP_LED_A"
 		(at 34.29 60.96 180)
 		(effects
 			(font
@@ -12987,6 +13262,16 @@
 		)
 		(uuid "610cdffb-4b7f-44db-8b6f-d0738d579f4c")
 	)
+	(label "TP_LED_A"
+		(at 55.88 101.6 180)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify right bottom)
+		)
+		(uuid "6307b942-26bd-4494-85f9-2c9cd0fce1d6")
+	)
 	(label "V_USB"
 		(at 44.45 218.44 180)
 		(effects
@@ -13016,6 +13301,16 @@
 			(justify right bottom)
 		)
 		(uuid "6393650a-e08c-4a1a-930e-93a57a32fa34")
+	)
+	(label "+3V3"
+		(at 33.02 101.6 180)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify right bottom)
+		)
+		(uuid "647713ae-e4ee-439f-b194-ba3d581140dd")
 	)
 	(label "GND"
 		(at 532.13 45.72 0)
@@ -13127,8 +13422,8 @@
 		)
 		(uuid "735d5e0d-1455-453a-9be0-cbb5878a0907")
 	)
-	(label "PULSE3"
-		(at 80.01 86.36 180)
+	(label "TP_LED_B"
+		(at 80.01 76.2 180)
 		(effects
 			(font
 				(size 1.15 1.15)
@@ -13237,7 +13532,7 @@
 		)
 		(uuid "7e7d4b5c-ebbe-4fc9-84d9-77e7fbcee9a1")
 	)
-	(label "TP_SDA"
+	(label "I2C_SDA"
 		(at 80.01 66.04 180)
 		(effects
 			(font
@@ -13247,7 +13542,7 @@
 		)
 		(uuid "7ea9371a-9e6c-4fdf-8257-95bdbb5487f7")
 	)
-	(label "LED_A"
+	(label "FB_LED_A"
 		(at 170.18 60.96 180)
 		(effects
 			(font
@@ -13507,7 +13802,7 @@
 		)
 		(uuid "b245a4b3-4905-450a-8f35-d6dbf03ea67b")
 	)
-	(label "I2C_SCL"
+	(label "LED_B"
 		(at 48.26 92.71 0)
 		(effects
 			(font
@@ -13697,7 +13992,7 @@
 		)
 		(uuid "c6a78996-80b0-4c1b-8b74-78c8a38dc343")
 	)
-	(label "EP_SDA"
+	(label "PULSE3"
 		(at 170.18 86.36 180)
 		(effects
 			(font
@@ -13727,7 +14022,7 @@
 		)
 		(uuid "c9d51cf0-b422-4c53-ad14-fda39c3784af")
 	)
-	(label "EP_SDA"
+	(label "FB_LED_A"
 		(at 54.61 60.96 0)
 		(effects
 			(font
@@ -13757,7 +14052,7 @@
 		)
 		(uuid "cbcc2d6e-f1fa-4efa-be93-ad04d78b0693")
 	)
-	(label "GND"
+	(label "LED_B"
 		(at 214.63 386.08 180)
 		(effects
 			(font
@@ -13817,7 +14112,7 @@
 		)
 		(uuid "d74603f4-af93-4d7e-b626-717b0ccc265b")
 	)
-	(label "I2C_SDA"
+	(label "LED_A"
 		(at 48.26 69.85 0)
 		(effects
 			(font
@@ -13837,7 +14132,7 @@
 		)
 		(uuid "d87c5a74-9369-41ff-bbb4-9aee9f443aad")
 	)
-	(label "TP_SCL"
+	(label "TP_LED_B"
 		(at 34.29 83.82 180)
 		(effects
 			(font
@@ -13987,7 +14282,7 @@
 		)
 		(uuid "e8a86abd-d003-4a83-a63f-71017edf0e71")
 	)
-	(label "LED_B"
+	(label "+3V3"
 		(at 251.46 386.08 0)
 		(effects
 			(font
@@ -14087,7 +14382,7 @@
 		)
 		(uuid "f7e3a180-d54d-4e83-b0db-9f24ce8f5641")
 	)
-	(label "LED_A"
+	(label "+3V3"
 		(at 187.96 386.08 0)
 		(effects
 			(font
@@ -14127,7 +14422,7 @@
 		)
 		(uuid "fce7ec5e-afd5-4efc-ad70-a08c3e4321d0")
 	)
-	(label "GND"
+	(label "LED_A"
 		(at 151.13 386.08 180)
 		(effects
 			(font
@@ -14281,8 +14576,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_3_Open")
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
 		(at 127 93.98 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14301,7 +14597,7 @@
 				)
 			)
 		)
-		(property "Value" "OPEN"
+		(property "Value" "FB 1-2"
 			(at 127 91.186 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14311,7 +14607,7 @@
 				)
 			)
 		)
-		(property "Footprint" "dual-host:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm_HostSelect"
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm"
 			(at 127 91.186 0)
 			(hide yes)
 			(show_name no)
@@ -14355,7 +14651,7 @@
 				)
 			)
 		)
-		(property "MPN" "OPEN"
+		(property "MPN" "FB 1-2"
 			(at 127 91.186 0)
 			(hide yes)
 			(show_name no)
@@ -14743,7 +15039,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-3P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 300.99 342.646 0)
 			(hide yes)
 			(show_name no)
@@ -14754,7 +15050,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_3P-P5.00_KF301-5.0-3P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 300.99 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -14765,7 +15061,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 300.99 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -14797,7 +15093,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474882"
+		(property "LCSC" "C577595"
 			(at 300.99 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -14808,7 +15104,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-3P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 300.99 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -14819,7 +15115,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 300.99 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -16340,7 +16636,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-3P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 567.69 117.856 0)
 			(hide yes)
 			(show_name no)
@@ -16351,7 +16647,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_3P-P5.00_KF301-5.0-3P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 567.69 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -16362,7 +16658,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 567.69 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -16394,7 +16690,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474882"
+		(property "LCSC" "C577595"
 			(at 567.69 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -16405,7 +16701,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-3P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 567.69 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -16416,7 +16712,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 567.69 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -16846,7 +17142,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-3P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 567.69 89.916 0)
 			(hide yes)
 			(show_name no)
@@ -16857,7 +17153,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_3P-P5.00_KF301-5.0-3P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 567.69 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -16868,7 +17164,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 567.69 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -16900,7 +17196,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474882"
+		(property "LCSC" "C577595"
 			(at 567.69 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -16911,7 +17207,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-3P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 567.69 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -16922,7 +17218,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 567.69 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -17985,7 +18281,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-3P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 567.69 75.946 0)
 			(hide yes)
 			(show_name no)
@@ -17996,7 +18292,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_3P-P5.00_KF301-5.0-3P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 567.69 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -18007,7 +18303,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 567.69 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -18039,7 +18335,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474882"
+		(property "LCSC" "C577595"
 			(at 567.69 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -18050,7 +18346,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-3P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 567.69 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -18061,7 +18357,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 567.69 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -18555,7 +18851,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-3P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 567.69 145.796 0)
 			(hide yes)
 			(show_name no)
@@ -18566,7 +18862,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_3P-P5.00_KF301-5.0-3P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 567.69 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18577,7 +18873,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 567.69 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18609,7 +18905,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474882"
+		(property "LCSC" "C577595"
 			(at 567.69 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18620,7 +18916,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-3P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 567.69 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18631,7 +18927,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 567.69 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18692,7 +18988,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-3P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 567.69 61.976 0)
 			(hide yes)
 			(show_name no)
@@ -18703,7 +18999,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_3P-P5.00_KF301-5.0-3P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 567.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -18714,7 +19010,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 567.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -18746,7 +19042,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474882"
+		(property "LCSC" "C577595"
 			(at 567.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -18757,7 +19053,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-3P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 567.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -18768,7 +19064,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 567.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -18809,8 +19105,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 24.13 152.4 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 24.13 154.94 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -18830,7 +19126,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-2P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 24.13 147.066 0)
 			(hide yes)
 			(show_name no)
@@ -18841,7 +19137,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_P5.00_KF301-5.0-2P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 24.13 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -18852,7 +19148,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 24.13 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -18884,7 +19180,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474881"
+		(property "LCSC" "C577595"
 			(at 24.13 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -18895,7 +19191,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-2P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 24.13 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -18906,7 +19202,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 24.13 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -18933,6 +19229,9 @@
 		)
 		(pin "2"
 			(uuid "26d52599-0571-42a8-83b7-d84645c13d40")
+		)
+		(pin "3"
+			(uuid "4affe390-a229-4fa0-aecb-999843635264")
 		)
 		(instances
 			(project "tub-sensor-hub"
@@ -19447,8 +19746,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_3_Open")
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
 		(at 44.45 83.82 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19467,7 +19767,7 @@
 				)
 			)
 		)
-		(property "Value" "OPEN"
+		(property "Value" "FB 1-2"
 			(at 44.45 81.026 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19477,7 +19777,7 @@
 				)
 			)
 		)
-		(property "Footprint" "dual-host:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm_HostSelect"
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm"
 			(at 44.45 81.026 0)
 			(hide yes)
 			(show_name no)
@@ -19521,7 +19821,7 @@
 				)
 			)
 		)
-		(property "MPN" "OPEN"
+		(property "MPN" "FB 1-2"
 			(at 44.45 81.026 0)
 			(hide yes)
 			(show_name no)
@@ -20161,8 +20461,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_3_Open")
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
 		(at 44.45 60.96 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20181,7 +20482,7 @@
 				)
 			)
 		)
-		(property "Value" "OPEN"
+		(property "Value" "FB 1-2"
 			(at 44.45 58.166 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20191,7 +20492,7 @@
 				)
 			)
 		)
-		(property "Footprint" "dual-host:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm_HostSelect"
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm"
 			(at 44.45 58.166 0)
 			(hide yes)
 			(show_name no)
@@ -20235,7 +20536,7 @@
 				)
 			)
 		)
-		(property "MPN" "OPEN"
+		(property "MPN" "FB 1-2"
 			(at 44.45 58.166 0)
 			(hide yes)
 			(show_name no)
@@ -21785,6 +22086,129 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 44.45 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7008d371-d1b9-4f9e-b16f-53e6b964d97f")
+		(property "Reference" "R84"
+			(at 44.45 97.536 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.14 1.14)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 44.45 105.41 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.14 1.14)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 44.45 97.536 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 97.536 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 44.45 97.536 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 44.45 97.536 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 44.45 97.536 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 44.45 97.536 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "JLC Class" "Basic"
+			(at 44.45 97.536 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb949cbf-8e14-49a3-977f-9a6d4f7bd81a")
+		)
+		(pin "2"
+			(uuid "6ecf7d67-861b-4b0b-bda4-8e89983819ac")
+		)
+		(instances
+			(project "tub-sensor-hub"
+				(path "/e3b200b3-5ab9-4d37-b1fc-cc1d030d6c03"
+					(reference "R84")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 748.03 267.97 0)
 		(unit 1)
@@ -21928,7 +22352,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-3P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 567.69 48.006 0)
 			(hide yes)
 			(show_name no)
@@ -21939,7 +22363,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_3P-P5.00_KF301-5.0-3P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 567.69 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -21950,7 +22374,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 567.69 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -21982,7 +22406,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474882"
+		(property "LCSC" "C577595"
 			(at 567.69 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -21993,7 +22417,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-3P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 567.69 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -22004,7 +22428,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 567.69 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -23194,7 +23618,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-3P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 567.69 103.886 0)
 			(hide yes)
 			(show_name no)
@@ -23205,7 +23629,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_3P-P5.00_KF301-5.0-3P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 567.69 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -23216,7 +23640,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 567.69 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -23248,7 +23672,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474882"
+		(property "LCSC" "C577595"
 			(at 567.69 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -23259,7 +23683,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-3P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 567.69 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -23270,7 +23694,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 567.69 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -25013,7 +25437,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-3P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 300.99 304.546 0)
 			(hide yes)
 			(show_name no)
@@ -25024,7 +25448,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_3P-P5.00_KF301-5.0-3P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 300.99 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -25035,7 +25459,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 300.99 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -25067,7 +25491,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474882"
+		(property "LCSC" "C577595"
 			(at 300.99 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -25078,7 +25502,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-3P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 300.99 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -25089,7 +25513,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 300.99 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -26538,8 +26962,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_3_Open")
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
 		(at 127 76.2 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26558,7 +26983,7 @@
 				)
 			)
 		)
-		(property "Value" "OPEN"
+		(property "Value" "FB 1-2"
 			(at 127 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26568,7 +26993,7 @@
 				)
 			)
 		)
-		(property "Footprint" "dual-host:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm_HostSelect"
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm"
 			(at 127 73.406 0)
 			(hide yes)
 			(show_name no)
@@ -26612,7 +27037,7 @@
 				)
 			)
 		)
-		(property "MPN" "OPEN"
+		(property "MPN" "FB 1-2"
 			(at 127 73.406 0)
 			(hide yes)
 			(show_name no)
@@ -27558,8 +27983,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_3_Open")
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
 		(at 127 58.42 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27578,7 +28004,7 @@
 				)
 			)
 		)
-		(property "Value" "OPEN"
+		(property "Value" "FB 1-2"
 			(at 127 55.626 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27588,7 +28014,7 @@
 				)
 			)
 		)
-		(property "Footprint" "dual-host:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm_HostSelect"
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm"
 			(at 127 55.626 0)
 			(hide yes)
 			(show_name no)
@@ -27632,7 +28058,7 @@
 				)
 			)
 		)
-		(property "MPN" "OPEN"
+		(property "MPN" "FB 1-2"
 			(at 127 55.626 0)
 			(hide yes)
 			(show_name no)
@@ -28653,7 +29079,7 @@
 				)
 			)
 		)
-		(property "Function" "THING / EPULSE"
+		(property "Function" "THING PLUS"
 			(at 92.71 61.976 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28908,7 +29334,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-3P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 300.99 266.446 0)
 			(hide yes)
 			(show_name no)
@@ -28919,7 +29345,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_3P-P5.00_KF301-5.0-3P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 300.99 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -28930,7 +29356,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 300.99 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -28962,7 +29388,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474882"
+		(property "LCSC" "C577595"
 			(at 300.99 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -28973,7 +29399,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-3P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 300.99 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -28984,7 +29410,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 300.99 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -31539,7 +31965,7 @@
 				)
 			)
 		)
-		(property "Value" "KF301-5.0-3P"
+		(property "Value" "KF2EDGR-2.54-3P"
 			(at 567.69 131.826 0)
 			(hide yes)
 			(show_name no)
@@ -31550,7 +31976,7 @@
 				)
 			)
 		)
-		(property "Footprint" "copper-lcsc:CONN-TH_3P-P5.00_KF301-5.0-3P"
+		(property "Footprint" "copper-lcsc:CONN-TH_3P-P2.54_KF2EDGR-2.54-3P"
 			(at 567.69 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -31561,7 +31987,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2303311900_Cixi-Kefa-Elec-KF2EDGR-2-54-3P_C577595.pdf"
 			(at 567.69 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -31593,7 +32019,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C474882"
+		(property "LCSC" "C577595"
 			(at 567.69 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -31604,7 +32030,7 @@
 				)
 			)
 		)
-		(property "MPN" "KF301-5.0-3P"
+		(property "MPN" "KF2EDGR-2.54-3P"
 			(at 567.69 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -31615,7 +32041,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Cixi Kefa Elec"
 			(at 567.69 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -32303,5 +32729,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
