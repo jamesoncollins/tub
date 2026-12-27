@@ -8,12 +8,30 @@ onboard LP jumper at GND. Leave JP50–58 open for NTC and J13 off for USB.
 
 ## Build
 
-On Windows, open the repository root in VS Code and press **Ctrl+Shift+B**
-to build FireBeetle and merge the image into `build/ble-fb/hub_firebeetle_full.bin`.
-Start VS Code from an activated ESP-IDF 5.5.3 shell unless the local SDK
-cache under `build/esp` is already installed. Run **FireBeetle: Reconfigure**
-from **Tasks: Run Task** to refresh CMake and the IntelliSense compilation
-database. Neither task flashes hardware.
+Open the repository root in VS Code with **CMake Tools** installed. Run
+**CMake: Select Configure Preset**, then **CMake: Build** with the matching
+build preset. Use CMake 3.21 or newer and Ninja.
+
+- **fb-debug** and **fb-release** use this workspace's local Windows cache
+  under `build/esp` with ESP-IDF 5.5.3, Python 3.11 and Espressif GCC 14.2.
+  Release uses ESP-IDF's performance optimization setting.
+- **fb-idf** uses an activated ESP-IDF 5.5.3 environment. On a fresh checkout,
+  launch VS Code from that shell and choose this preset. The SDK and tools
+  are installed separately.
+
+The equivalent commands from the repository root are
+
+```sh
+cmake --preset fb-debug
+cmake --build --preset fb-debug
+```
+
+Each preset writes a separate `sdkconfig`, `compile_commands.json` and
+`hub_firebeetle_full.bin` under `build/<preset>/`. The full image includes the
+bootloader, partition table and application for flashing at offset zero.
+Building never flashes a device.
+
+### Direct ESP-IDF builds
 
 From this directory in an activated ESP-IDF 5.5.3 shell, run the following
 commands. Each build directory holds its own sdkconfig. FireBeetle is the
@@ -42,10 +60,7 @@ gcc -std=c11 -Wall -Wextra -Werror -Isoftware/tub-sensor-hub-protocol/include -I
 python software/tub-sensor-hub-protocol/tests/check.py
 ```
 
-The FireBeetle BLE build used repository-root `build/ble-fb`.
-To generate the full image for offset zero in the build directory run
-`python -m esptool --chip esp32c6 merge_bin -o hub_firebeetle_full.bin '@flash_args'`.
-No device was flashed.
+Host tests and image checks do not establish hardware operation.
 
 ## FireBeetle BLE
 

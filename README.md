@@ -9,6 +9,7 @@ The system will use a Bluetooth Low Energy (BLE) sensor node that can read at le
 - [System architecture](docs/architecture.md)
 - [Design decisions](docs/design-decisions.md)
 - [Flow sensor candidates](docs/flow-sensors.md)
+- [FireBeetle firmware and CMake presets](devices/ble-sensor-node/firmware/tub-sensor-hub/README.md#build)
 - [Shared sensor hub and CrowPanel I²C protocol](software/tub-sensor-hub-protocol/README.md)
 
 | Device | Parts list |
